@@ -10,7 +10,8 @@
  * data which has been fetched from server
  * data which are prepared for server
  * current input value
-  * Bobril is pretty fast, but be aware on slow API calling (server, etc.) in your update actions
+  * Bobril is pretty fast in re-rendering for each char
+  * but be aware on slow API calling (server, etc.) in your update actions
  * meta data for layouts
   * error queues
   * dialogs
