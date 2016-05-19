@@ -4,6 +4,7 @@
 * use as much as possible specific cursors
 * if you want to modify more sub states then you should create two actions with specified cursors. Then invoke actions synchronously. b.invalidate waits for both actions. If actions take a long time then intermediate state will be rendered between actions.
 * function should not be passed through parameters into action
+* never throw in actions!!!
 
 ### Common creation and invoking
 * implementation:
